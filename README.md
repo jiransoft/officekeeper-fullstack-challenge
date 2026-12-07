@@ -11,7 +11,11 @@
 ## 과제 시작
 
 1. 이 레포를 **"Use this template"** → 본인 계정 **Private 레포**로 생성
-2. **`serithemage`를 Collaborator로 초대** (첫 커밋 전에 보내주세요 — 이것이 과제 시작 신고입니다)
+2. 아래 평가자 계정을 모두 Collaborator로 초대 (첫 커밋 전에 보내주세요 — 이것이 과제 시작 신고입니다)
+   - `ni-seokmin`
+   - `jiran-jinsseof`
+   - `jiran-jcpark`
+   - `jiran-hijune2104`
 3. 아래 과제를 구현하고, 마감 전 최종 커밋을 push
 
 ---
