@@ -17,6 +17,7 @@
    - `jiran-jcpark`
    - `jiran-hijune2104`
 3. 아래 과제를 구현하고, 마감 전 최종 커밋을 push
+4. 과제를 완료하고 jc.park@jiran.com, hijune2104@jiran.com, jinsseof@jiran.com에 완료 메일을 보내주세요
 
 ---
 
